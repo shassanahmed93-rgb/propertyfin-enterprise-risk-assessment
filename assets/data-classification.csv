@@ -1,0 +1,11 @@
+Data ID,Data Category,Examples,Classification,Primary Assets,Handling Expectations
+D-01,Customer identity data,Names emails account identifiers,Confidential,A-01; A-03; A-13,Role-based access encryption in transit/at rest retention controls
+D-02,Property information,Addresses property attributes valuation requests,Confidential,A-03; A-04; A-06,Need-to-know access tenant segregation integrity checks
+D-03,Valuation outputs,Estimated property values reports and model outputs,Confidential,A-01; A-02; A-04; A-07,Protect integrity and customer-specific access
+D-04,Authentication secrets,Passwords tokens API keys service credentials,Restricted,A-08; A-09; A-14,Secret vault rotation least privilege no plaintext repositories
+D-05,Model source and parameters,Model code weights configuration and release artifacts,Confidential,A-04; A-05,Versioning peer review controlled release and integrity validation
+D-06,Security telemetry,Authentication audit and infrastructure logs,Confidential,A-11,Restricted access integrity protection and defined retention
+D-07,Employee personal data,HR and contractor records,Restricted,A-15,HR-only access approved purpose and retention
+D-08,Privacy request records,Identity verification and request status,Confidential,A-16,Restricted access identity verification and auditable fulfillment
+D-09,Financial/billing data,Subscription and invoice information,Confidential,A-17,Finance access reconciliation and secure processing
+D-10,Risk and assurance evidence,Policies control tests risk decisions,Confidential,A-18,Controlled access versioning and evidence provenance
