@@ -1,0 +1,19 @@
+Asset ID,Asset,Description,Owner,Data/Business Criticality,Confidentiality,Integrity,Availability
+A-01,Customer portal,Web application for customer accounts and valuation requests,Head of Engineering,High,High,High,High
+A-02,Lender API,Multi-tenant API for lender and investor integrations,Head of Engineering,Critical,High,Critical,High
+A-03,Customer database,Customer identities and property/valuation records,Data Owner,Critical,Critical,High,High
+A-04,Valuation engine,Service calculating property valuation estimates,Head of Valuation Operations,Critical,Medium,Critical,High
+A-05,Model repository,Source code and model artifacts,ML Engineering Lead,High,Medium,Critical,Medium
+A-06,Property data ingestion,Pipeline importing licensed property/comparable-sales data,Data Engineering Lead,High,Medium,Critical,High
+A-07,Object storage,Reports exports and application objects,Cloud Engineering Lead,High,High,High,High
+A-08,Identity provider,Workforce and application identity service,IT Manager,Critical,Critical,Critical,High
+A-09,Cloud control plane,Cloud accounts configuration and privileged roles,Cloud Engineering Lead,Critical,Critical,Critical,Critical
+A-10,Workforce endpoints,Managed employee and contractor devices,IT Manager,High,High,High,Medium
+A-11,Central logging platform,Security and application logs and alerts,Security Lead,High,High,High,High
+A-12,Backup vault,Database and object recovery copies,Cloud Engineering Lead,Critical,High,Critical,Critical
+A-13,Customer support platform,Support tickets and customer communications,Support Director,High,High,Medium,Medium
+A-14,Vendor credentials,API keys and service integration secrets,Vendor Manager,Critical,Critical,Critical,High
+A-15,HR records,Employee and contractor records,HR Director,High,Critical,High,Low
+A-16,Privacy request tracker,Data subject/consumer request workflow,Privacy Officer,High,High,High,Medium
+A-17,Billing platform,Customer subscriptions and billing events,Finance Director,Medium,High,High,Medium
+A-18,GRC records,Risk register policies assessments and evidence,Security Lead,High,High,High,Medium
